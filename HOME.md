@@ -32,6 +32,16 @@ A aplicação desse passo é de extrema importância, devido ao fato de preparar
 Em suma, esse trabalho foca na busca de vários artigos relacionados na área de interesse do projeto da equipe, aonde a mesma, irá ler e abordar informações úteis que poderão ou não, servirem com base de estudo para os próximos passos da elaboração do projeto, principalmente quando se trata do método proposto de estudo e da relevância do projeto ao meio acadêmico.
 Após este levantamento bibliográfico, passamos para a fase onde pesquisamos sobre os componentes de automação industrial a serem utilizados, como sensores, motores, qual o controlador lógico programável,   linguagem   de programação utilizada pelo CLP, entre outros. 
 
+_**Problemática**_
+
+As questões mais comuns que foram levantadas durante o trabalho foram:
+
+* Como garantir eficácia no envasamento das garrafas?
+* Como identificar as garrafas que não atingirem o padrão de nível estabelecido?
+* Como retirar as garrafas que não atingirem o padrão de nível estabelecido?
+* Como fazer esse sistema garantindo uma faixa de falha aceitável?
+
+
 ## RESULTADOS E DISCUSSÕES
 
 
