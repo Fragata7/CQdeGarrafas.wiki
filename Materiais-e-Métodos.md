@@ -3,10 +3,10 @@ Para a realização do projeto foi necessário fazer primeiro uma revisão siste
 ## PROBLEMAS ABORDADOS
 As questões mais comuns que foram levantadas durante o trabalho foram:
 
-* * Como garantir eficácia no envasamento das garrafas?
-* * Como identificar as garrafas que não atingirem o padrão de nível estabelecido?
-* * Como retirar as garrafas que não atingirem o padrão de nível estabelecido?
-* * Como fazer esse sistema garantindo uma faixa de falha aceitável?
+* Como garantir eficácia no envasamento das garrafas?
+* Como identificar as garrafas que não atingirem o padrão de nível estabelecido?
+* Como retirar as garrafas que não atingirem o padrão de nível estabelecido?
+* Como fazer esse sistema garantindo uma faixa de falha aceitável?
 
 ## DISPOSITIVOS DE CONTROLE E AUTOMAÇÃO
 
