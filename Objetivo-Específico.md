@@ -1,0 +1,1 @@
+Detectar os possíveis erros no nível de líquido das garrafas na esteira.
