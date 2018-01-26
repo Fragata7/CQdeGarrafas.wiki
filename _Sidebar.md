@@ -1,24 +1,19 @@
-# Apresentação
+# Projeto Envasadora
+
 [[ Apresentação da equipe]]
 
-# Resumo
+[[ Resumo ]]
 
-# Introdução
-
-# Objetivos
+[[ Introdução ]]
 
 [[Objetivo Geral]]
 
-[[Objetivo Específico]]
+[[ Objetivo Específico]]
 
-# Materiais e Métodos
+[[ Materiais e Métodos ]]
 
-[[Problemática]]
+[[ Resultados e Discussões ]]
 
-[[Materiais de Controle e Automação]]
+[[ Conclusão ]]
 
-# Resultados e Discussões
-
-# Conclusão
-
-# Referências Bibliográficas
+[[ Referências Bibliográficas]]
