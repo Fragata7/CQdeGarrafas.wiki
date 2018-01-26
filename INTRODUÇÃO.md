@@ -2,3 +2,4 @@ A indústria vem sendo cada vez mais desafiada com a competição internacional.
 Este trabalho não tem a mesma dimensão encontrada na indústria, mas apresenta um simples controle físico dos equipamentos usados para o controle de um processo industrial. Sendo assim, pretende-se simular um sistema de controle, onde são utilizados os conceitos de controle de um único processo, sendo o mesmo de caráter didático e de pequeno porte.
 
 
+
