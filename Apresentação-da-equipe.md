@@ -7,6 +7,7 @@ Equipe composta por:
 * Elias Cordeiro de Noronha
 * Matheus Campelo da Silva
 * Tássila Mafra Cassin
+* Wendrew Felipe 
 
 
 Estamos aqui com o intuito de realizar um trabalho para obtenção de nota parcial na disciplina de **Projeto Mecatrônico Aplicado**, ministrada pelo prof. M.Sc. Anderson Gadelha Fontoura.
