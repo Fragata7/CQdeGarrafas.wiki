@@ -11,3 +11,11 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 ## DISPOSITIVOS DE CONTROLE E AUTOMAÇÃO
 
 ### Controlador Lógico Programável
+
+### WebCam
+
+### Rapberry Pi
+
+### Válvulas Pneumáticas
+
+### 
