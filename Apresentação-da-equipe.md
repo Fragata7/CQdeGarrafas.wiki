@@ -10,4 +10,4 @@ Equipe composta por:
 * Wendrew Felipe 
 
 
-Estamos aqui com o intuito de realizar um trabalho para obtenção de nota parcial na disciplina de **Projeto Mecatrônico Aplicado**, ministrada pelo prof. M.Sc. Anderson Gadelha Fontoura.
+O trabalho proposto é um sistema de controle de qualidade de envasamento de garrafas para a disciplina de **Projeto Mecatrônico Aplicado**, ministrada pelo prof. M.Sc. Anderson Gadelha Fontoura.
