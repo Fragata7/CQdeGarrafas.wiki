@@ -12,10 +12,17 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 
 ### Controlador Lógico Programável
 
+(PROGRAMAÇÃO)(FOTOS)
+
 ### WebCam
+(PROGRAMAÇÃO)(FOTOS)
 
 ### Rapberry Pi
+(PROGRAMAÇÃO)(FOTOS)
 
 ### Válvulas Pneumáticas
+(ACIONAMENTO ELÉTRICO)(FOTOS)
 
-### 
+### Sensor óptico
+(COMO FOI LIGADO)(FOTOS)
+
