@@ -26,3 +26,7 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 ### Sensor óptico
 (COMO FOI LIGADO)(FOTOS)
 
+## FLUXOGRAMA DO SISTEMA
+
+
+
