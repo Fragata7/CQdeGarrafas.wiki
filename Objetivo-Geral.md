@@ -1,1 +1,2 @@
-Analisar o nível de líquido dentro da garrada para despacho do produto ou retirada da esteira, por meio de visão computacional e sensoriamento.
+
+Desenvolver um trabalho de impacto industrial melhorando a inspeção de uma linha de produção aumentando a confiabilidade dos lotes produzidos que passarão para outro setor responsável pela distribuição do produto no mercado como logística ou setor de expedição. 
