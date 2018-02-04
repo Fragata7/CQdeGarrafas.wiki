@@ -12,21 +12,11 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 
 ### Controlador Lógico Programável
 
-(PROGRAMAÇÃO)(FOTOS)
+O dispositivo usado foi o Zelio SR3 B261BD, esse CLP aceita entradas "inputs" 127 volts ~ 220 volts que influenciaram diretamente na ligação eletrica uma vez que os sensores tinha tensão de trabalho de 24 volts, para fazer a comunicação dos sensores que eram do tipo indutivo NPN foi necessario utilizar relés. Nas saídas foram ligados os atuadores conforme sua ordem de tensão de trabalho a programação do sistema está anexada na aba CODE
 
-### WebCam
-(PROGRAMAÇÃO)(FOTOS)
 
-### Raspberry Pi
-(PROGRAMAÇÃO)(FOTOS)
-
-### Válvulas Pneumáticas
-(ACIONAMENTO ELÉTRICO)(FOTOS)
-
-### Sensor óptico
-(COMO FOI LIGADO)(FOTOS)
 
 ## FLUXOGRAMA DO SISTEMA
 
-
+Está anexado na aba CODE juntamente com o modelo em rede de Petri
 
