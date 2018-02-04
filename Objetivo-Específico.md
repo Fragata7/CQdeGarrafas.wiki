@@ -1,1 +1,2 @@
-1. O uso de CLP, sensores, atuadores pneumáticos e visão computacional para inspeção do envasamento de garrafas
+1. Automatizar um processo de produção industrial com o uso de CLP, sensores, atuadores pneumáticos e visão computacional 
+2. Inspeção do volume de liquido de garrafas usando sensor capacitivo e visão computacional  
