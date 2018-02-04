@@ -22,7 +22,6 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 
 ### Válvulas Pneumáticas
 (ACIONAMENTO ELÉTRICO)(FOTOS)
-![](CQdeGarrafas /CircuitoPneumático.png)
 
 ### Sensor óptico
 (COMO FOI LIGADO)(FOTOS)
