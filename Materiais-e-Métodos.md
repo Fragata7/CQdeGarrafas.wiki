@@ -17,7 +17,7 @@ As questões mais comuns que foram levantadas durante o trabalho foram:
 ### WebCam
 (PROGRAMAÇÃO)(FOTOS)
 
-### Rapberry Pi
+### Raspberry Pi
 (PROGRAMAÇÃO)(FOTOS)
 
 ### Válvulas Pneumáticas
