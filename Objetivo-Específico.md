@@ -1,1 +1,1 @@
-Detectar os possíveis erros no nível de líquido das garrafas na esteira.
+1. O uso de CLP, sensores, atuadores pneumáticos e visão computacional para inspeção do envasamento de garrafas
